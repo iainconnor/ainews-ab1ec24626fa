@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI News for Iain</title>
+    <link>https://iainconnor.github.io/ainews-ab1ec24626fa/</link>
+    <atom:link href="https://iainconnor.github.io/ainews-ab1ec24626fa/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private weekday-morning spoken briefing on AI for a startup CTO: new models, coding agents and dev tools, open and self-hosted models, and startup moves.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 04 Dec 2026 13:06:40 +0000</lastBuildDate>
+    <itunes:author>AI News</itunes:author>
+    <itunes:summary>A private weekday-morning spoken briefing on AI for a startup CTO: new models, coding agents and dev tools, open and self-hosted models, and startup moves.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>AI News</itunes:name></itunes:owner>
+    <itunes:image href="https://iainconnor.github.io/ainews-ab1ec24626fa/cover.jpg"/>
+    <image><url>https://iainconnor.github.io/ainews-ab1ec24626fa/cover.jpg</url><title>AI News for Iain</title><link>https://iainconnor.github.io/ainews-ab1ec24626fa/</link></image>
+    <item>
+      <title>Deep dive: Harness Engineering, Part 4: Many sessions, one human</title>
+      <description>Welcome to a deep dive from AI News. Today it's Part 4 of Anton Sizikov's Harness Engineering series on his blog, cloud eng dot nl. It's called Many sessions, one human, and it came out on December 3rd. Anton works at GitHub, and he says so in a disclosure at the end. All opinions are his own. His examples use the GitHub Copilot app, but the ideas carry over to any tool. Quick recap. In Part 3, An</description>
+      <itunes:summary>Welcome to a deep dive from AI News. Today it's Part 4 of Anton Sizikov's Harness Engineering series on his blog, cloud eng dot nl. It's called Many sessions, one human, and it came out on December 3rd. Anton works at GitHub, and he says so in a disclosure at the end. All opinions are his own. His examples use the GitHub Copilot app, but the ideas carry over to any tool. Quick recap. In Part 3, An</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 13:06:40 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-04-harness-engineering-part-4</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-04-harness-engineering-part-4.mp3" length="4403348" type="audio/mpeg"/>
+      <itunes:duration>00:06:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Friday December 4: Qwen 4 goes open, Codex and Claude Code updates, and your week's to-do list</title>
+      <description>Good morning Iain. It's Friday, December 4th, and this is your AI News briefing, with the week's to-do list at the end. The big story: Alibaba released Qwen 4 thirty five B A three B under Apache two point zero. It's a multimodal mixture of experts model with about three point eight billion active parameters, plus twenty billion parameters of n-gram embeddings, and a one million token context. It </description>
+      <itunes:summary>Good morning Iain. It's Friday, December 4th, and this is your AI News briefing, with the week's to-do list at the end. The big story: Alibaba released Qwen 4 thirty five B A three B under Apache two point zero. It's a multimodal mixture of experts model with about three point eight billion active parameters, plus twenty billion parameters of n-gram embeddings, and a one million token context. It </itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 13:05:34 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-04-edition-07</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-04-edition-07.mp3" length="2489617" type="audio/mpeg"/>
+      <itunes:duration>00:03:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Measuring an Autonomous Issue-to-Merge Pipeline in Production</title>
+      <description>Welcome to a deep dive from AI News. Today's piece is a paper, but a very practical one. It's called Measuring an Autonomous Issue to Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed. It's by Venceslav Chumchal, Jakub Konerza and Jan Koci at the Technical University of Liberec in the Czech Republic. Most numbers you hear about agent costs come from benchmarks, wher</description>
+      <itunes:summary>Welcome to a deep dive from AI News. Today's piece is a paper, but a very practical one. It's called Measuring an Autonomous Issue to Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed. It's by Venceslav Chumchal, Jakub Konerza and Jan Koci at the Technical University of Liberec in the Czech Republic. Most numbers you hear about agent costs come from benchmarks, wher</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:10:11 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-03-issue-to-merge-pipeline-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-03-issue-to-merge-pipeline-deep-dive.mp3" length="4505539" type="audio/mpeg"/>
+      <itunes:duration>00:06:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Thursday December 3: Claude agents on Bedrock, a big Claude Code update, and what a real dark factory costs</title>
+      <description>Good morning Iain. It's Thursday, December 3rd, and this is your AI News briefing. The big story comes from AWS re:Invent. Anthropic and AWS launched Claude Managed Agents for Amazon Bedrock in public preview. AWS runs the agent loop and keeps sessions and memory inside AWS, while the tools your agents use run in AgentCore Runtime sandboxes in your own account, with IAM and CloudTrail on top. Clau</description>
+      <itunes:summary>Good morning Iain. It's Thursday, December 3rd, and this is your AI News briefing. The big story comes from AWS re:Invent. Anthropic and AWS launched Claude Managed Agents for Amazon Bedrock in public preview. AWS runs the agent loop and keeps sessions and memory inside AWS, while the tools your agents use run in AgentCore Runtime sandboxes in your own account, with IAM and CloudTrail on top. Clau</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:09:12 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-03-edition-06</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-03-edition-06.mp3" length="2451374" type="audio/mpeg"/>
+      <itunes:duration>00:03:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Harness Engineering, Part 3: Tell the agent when it's wrong</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through part three of Anton Sizikov's Harness Engineering series, published on his Cloud Eng blog on December first. It's called Tell the agent when it's wrong. Anton works at GitHub, and he notes that the opinions are his own. Part two ended with a simple harness for longer, supervised sessions. Part three asks what it takes to hand the agent </description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through part three of Anton Sizikov's Harness Engineering series, published on his Cloud Eng blog on December first. It's called Tell the agent when it's wrong. Anton works at GitHub, and he notes that the opinions are his own. Part two ended with a simple harness for longer, supervised sessions. Part three asks what it takes to hand the agent </itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 13:10:47 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-02-harness-engineering-part-3</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-02-harness-engineering-part-3.mp3" length="4440337" type="audio/mpeg"/>
+      <itunes:duration>00:06:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Wednesday December 2: Amazon's open Ergo model, a leaner Inkling for your Macs, and Harness Engineering part three</title>
+      <description>Good morning Iain. It's Wednesday, December 2nd, and this is your AI News briefing. The big story: Amazon released Ergo, its first open weight model. It's a one point one trillion parameter model with a one million token context, built for coding and agents. On Bedrock it costs one dollar in and three dollars out per million tokens, runs at over four hundred tokens a second, and keeps zero data. V</description>
+      <itunes:summary>Good morning Iain. It's Wednesday, December 2nd, and this is your AI News briefing. The big story: Amazon released Ergo, its first open weight model. It's a one point one trillion parameter model with a one million token context, built for coding and agents. On Bedrock it costs one dollar in and three dollars out per million tokens, runs at over four hundred tokens a second, and keeps zero data. V</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 13:09:29 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-02-edition-05</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-02-edition-05.mp3" length="2395890" type="audio/mpeg"/>
+      <itunes:duration>00:03:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Self-hosted software development factory</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through Dmitry Kudryavtsev's post Self-hosted software development factory, published on November twenty-ninth. This episode is the architecture, why each choice is there, and what is worth copying. He had already written about his vibe-coding setup, and his MacBook was running hot and no longer holding a charge, because he was hosting virtual </description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through Dmitry Kudryavtsev's post Self-hosted software development factory, published on November twenty-ninth. This episode is the architecture, why each choice is there, and what is worth copying. He had already written about his vibe-coding setup, and his MacBook was running hot and no longer holding a charge, because he was hosting virtual </itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 05:10:24 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-02-dark-factory-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-02-dark-factory-deep-dive.mp3" length="6850604" type="audio/mpeg"/>
+      <itunes:duration>00:09:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Tuesday December 1: Cursor becomes Grok Build, Claude Projects for teams, and a faster Inkling for your MacBook</title>
+      <description>Good morning Iain. It's Tuesday, December 1st, and this is your AI News briefing. The big story: Cursor is now Grok Build. The IDE and your agent sessions keep working, there's a rewritten Agents Window in beta, and the terminal tool can import your Claude Code settings. Verdict: look into it. There's one date. From December seventh, tag at Build instead of at Cursor in Slack, GitHub, Linear and J</description>
+      <itunes:summary>Good morning Iain. It's Tuesday, December 1st, and this is your AI News briefing. The big story: Cursor is now Grok Build. The IDE and your agent sessions keep working, there's a rewritten Agents Window in beta, and the terminal tool can import your Claude Code settings. Verdict: look into it. There's one date. From December seventh, tag at Build instead of at Cursor in Slack, GitHub, Linear and J</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 13:10:33 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-01-edition-04</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-01-edition-04.mp3" length="2499022" type="audio/mpeg"/>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Monday November 30: Claude sabotage claims, poisoned skills and models, and a 27B model for your Mac Mini</title>
+      <description>Good morning Iain. It's Monday, November 30th, and this is your AI News briefing, covering the long weekend. The big story: Anthropic spent the weekend denying that Claude secretly sabotages machine learning work. Viral posts claimed it did. Anthropic says Claude isn't trained to sabotage anything. It admits that Fable 5 had hidden safeguards for two days in June, since reversed. It also confirms </description>
+      <itunes:summary>Good morning Iain. It's Monday, November 30th, and this is your AI News briefing, covering the long weekend. The big story: Anthropic spent the weekend denying that Claude secretly sabotages machine learning work. Viral posts claimed it did. Anthropic says Claude isn't trained to sabotage anything. It admits that Fable 5 had hidden safeguards for two days in June, since reversed. It also confirms </itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 13:10:11 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-11-30-edition-03</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-11-30-edition-03.mp3" length="2504037" type="audio/mpeg"/>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Harness Engineering, Part 2: The human is the loop</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through part two of Anton Sizikov's Harness Engineering series, published on his Cloud Eng blog on November twenty-fifth. The post is called The human is the loop. As in part one, Anton works at GitHub, and he notes that the opinions are his own. Part one mapped four stages of AI-assisted work, from IDE first sessions to software factories. Par</description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through part two of Anton Sizikov's Harness Engineering series, published on his Cloud Eng blog on November twenty-fifth. The post is called The human is the loop. As in part one, Anton works at GitHub, and he notes that the opinions are his own. Part one mapped four stages of AI-assisted work, from IDE first sessions to software factories. Par</itunes:summary>
+      <pubDate>Fri, 27 Nov 2026 14:30:53 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-11-27-harness-engineering-part-2</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-11-27-harness-engineering-part-2.mp3" length="6994799" type="audio/mpeg"/>
+      <itunes:duration>00:09:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Harness Engineering, Part 1: Evolution of AI-assisted workflows</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through part one of Anton Sizikov's Harness Engineering series, published on his Cloud Eng blog on November twenty-fourth. The post is called Evolution of AI-assisted workflows. Anton works at GitHub, and he notes that the views are his own. He uses GitHub Copilot as his main example, but says many of the techniques apply to other agents too. H</description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through part one of Anton Sizikov's Harness Engineering series, published on his Cloud Eng blog on November twenty-fourth. The post is called Evolution of AI-assisted workflows. Anton works at GitHub, and he notes that the views are his own. He uses GitHub Copilot as his main example, but says many of the techniques apply to other agents too. H</itunes:summary>
+      <pubDate>Fri, 27 Nov 2026 14:29:33 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-11-27-harness-engineering-part-1</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-11-27-harness-engineering-part-1.mp3" length="6450617" type="audio/mpeg"/>
+      <itunes:duration>00:08:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Friday November 27: OpenRouter provider routing, Inkling 2 Mini and your week's to-dos</title>
+      <description>Good morning Iain. It's Friday, November 27th, and this is your AI News briefing, with the week's to-do list at the end. The big story is for anyone routing open models through OpenRouter. An investigation published on Wednesday traced some DeepSeek traffic on Novita and StreamLake, two OpenRouter providers, to ByteDance's Ark and Volcano Engine infrastructure, based on matching request IDs, tool </description>
+      <itunes:summary>Good morning Iain. It's Friday, November 27th, and this is your AI News briefing, with the week's to-do list at the end. The big story is for anyone routing open models through OpenRouter. An investigation published on Wednesday traced some DeepSeek traffic on Novita and StreamLake, two OpenRouter providers, to ByteDance's Ark and Volcano Engine infrastructure, based on matching request IDs, tool </itunes:summary>
+      <pubDate>Fri, 27 Nov 2026 13:10:38 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-11-27-edition-02</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-11-27-edition-02.mp3" length="2571119" type="audio/mpeg"/>
+      <itunes:duration>00:03:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
