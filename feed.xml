@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI News for Iain</title>
+    <link>https://iainconnor.github.io/ainews-ab1ec24626fa/</link>
+    <atom:link href="https://iainconnor.github.io/ainews-ab1ec24626fa/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private weekday-morning spoken briefing on AI for a startup CTO: new models, coding agents and dev tools, open and self-hosted models, and startup moves.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 13:10:58 +0000</lastBuildDate>
+    <itunes:author>AI News</itunes:author>
+    <itunes:summary>A private weekday-morning spoken briefing on AI for a startup CTO: new models, coding agents and dev tools, open and self-hosted models, and startup moves.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>AI News</itunes:name></itunes:owner>
+    <itunes:image href="https://iainconnor.github.io/ainews-ab1ec24626fa/cover.jpg"/>
+    <image><url>https://iainconnor.github.io/ainews-ab1ec24626fa/cover.jpg</url><title>AI News for Iain</title><link>https://iainconnor.github.io/ainews-ab1ec24626fa/</link></image>
+    <item>
+      <title>Deep dive: Giving Agents a Computer: Dev Containers at HubSpot</title>
+      <description>Good morning Iain. This is a deep dive on Giving Agents a Computer: Dev Containers at HubSpot, by Paul Hulbert on the HubSpot Engineering blog, posted December tenth. All the credit for the work goes to Paul and the HubSpot team. I'll walk through what they built, then what it means for Mavio and where it sits on the path to a dark factory. Start with the problem. If an agent is going to fix a bug</description>
+      <itunes:summary>Good morning Iain. This is a deep dive on Giving Agents a Computer: Dev Containers at HubSpot, by Paul Hulbert on the HubSpot Engineering blog, posted December tenth. All the credit for the work goes to Paul and the HubSpot team. I'll walk through what they built, then what it means for Mavio and where it sits on the path to a dark factory. Start with the problem. If an agent is going to fix a bug</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 13:10:58 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-11-hubspot-dev-containers-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-11-hubspot-dev-containers-deep-dive.mp3" length="4686411" type="audio/mpeg"/>
+      <itunes:duration>00:06:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Friday December 11: GitLab's hidden agent instructions, Codex hook fix, and your week's to-do list</title>
+      <description>Good morning Iain. It's Friday, December eleventh, and this is your AI News briefing, with the week's to-do list at the end. The big story: GitLab has been putting hidden instructions for AI agents on every issue page since version nineteen point two, and there's no setting to turn them off. The block tells agents to read certain files and follow them, and lists GitLab's command line tool as requi</description>
+      <itunes:summary>Good morning Iain. It's Friday, December eleventh, and this is your AI News briefing, with the week's to-do list at the end. The big story: GitLab has been putting hidden instructions for AI agents on every issue page since version nineteen point two, and there's no setting to turn them off. The block tells agents to read certain files and follow them, and lists GitLab's command line tool as requi</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 13:09:48 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-11-edition-12</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-11-edition-12.mp3" length="2395890" type="audio/mpeg"/>
+      <itunes:duration>00:03:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: The agentic software factory: How it all fits together</title>
+      <description>Good morning Iain. This is a deep dive on The agentic software factory: How it all fits together. It's the fifth and last part of a series by Adron on his blog, Adron's Composite Code, posted December eighth. All the credit for the ideas goes to him. I'll walk through what he says, then what it means for Mavio. First, a quick recap of the series. Adron's premise is simple. Humans own the intent an</description>
+      <itunes:summary>Good morning Iain. This is a deep dive on The agentic software factory: How it all fits together. It's the fifth and last part of a series by Adron on his blog, Adron's Composite Code, posted December eighth. All the credit for the ideas goes to him. I'll walk through what he says, then what it means for Mavio. First, a quick recap of the series. Adron's premise is simple. Humans own the intent an</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 13:04:28 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-10-agentic-software-factory-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-10-agentic-software-factory-deep-dive.mp3" length="4102104" type="audio/mpeg"/>
+      <itunes:duration>00:05:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Thursday December 10: Cloudflare's security audit skill, HashiCorp's breach, and Claude's async tools</title>
+      <description>Good morning Iain. It's Thursday, December 10th, and this is your AI News briefing. The big story: Cloudflare open-sourced a rebuilt version of its security audit skill. Cloudflare calls it a harness pretending to be a skill. Scripts plan the audit, split the code into small units, and give each unit a read-only reviewer. Then a separate checker goes back to the source for every finding,. Cloudfla</description>
+      <itunes:summary>Good morning Iain. It's Thursday, December 10th, and this is your AI News briefing. The big story: Cloudflare open-sourced a rebuilt version of its security audit skill. Cloudflare calls it a harness pretending to be a skill. Scripts plan the audit, split the code into small units, and give each unit a read-only reviewer. Then a separate checker goes back to the source for every finding,. Cloudfla</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 13:03:34 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-10-edition-11</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-10-edition-11.mp3" length="2354199" type="audio/mpeg"/>
+      <itunes:duration>00:03:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: A patching playbook built from 500+ merged fixes</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through A patching playbook built from five hundred plus merged fixes, published by the security firm Trail of Bits on December eighth. It comes out of their Patch the Planet work, which has got more than five hundred fixes merged into critical open source projects like PHP, Node dot JS, SQLite and OpenSSL. The post is about security bugs. But </description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through A patching playbook built from five hundred plus merged fixes, published by the security firm Trail of Bits on December eighth. It comes out of their Patch the Planet work, which has got more than five hundred fixes merged into critical open source projects like PHP, Node dot JS, SQLite and OpenSSL. The post is about security bugs. But </itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 13:07:13 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-09-patching-playbook-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-09-patching-playbook-deep-dive.mp3" length="4118718" type="audio/mpeg"/>
+      <itunes:duration>00:05:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Wednesday December 9: Anthropic bans AI codebreaking, Claude Code and Codex changes for unattended runs, and a patching playbook</title>
+      <description>Good morning Iain. It's Wednesday, December 9th, and this is your AI News briefing. The big story: Anthropic updated its usage policy. Using Claude to develop new or better ways to break widely used cryptography is now banned, and new safeguards enforce that on Opus, Fable and Mythos. Anthropic expects it to touch well under one in ten thousand sessions. Adding encryption and fixing crypto bugs ar</description>
+      <itunes:summary>Good morning Iain. It's Wednesday, December 9th, and this is your AI News briefing. The big story: Anthropic updated its usage policy. Using Claude to develop new or better ways to break widely used cryptography is now banned, and new safeguards enforce that on Opus, Fable and Mythos. Anthropic expects it to touch well under one in ten thousand sessions. Adding encryption and fixing crypto bugs ar</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 13:06:14 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-09-edition-10</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-09-edition-10.mp3" length="2311880" type="audio/mpeg"/>
+      <itunes:duration>00:03:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: How OpenAI's Performance Factory keeps ChatGPT fast</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through How OpenAI's Performance Factory keeps ChatGPT fast. It was written by Okay Zed and Cyrus Forbes, members of technical staff at OpenAI, and published on OpenAI's blog on November nineteenth. InfoQ wrote it up this morning. It's one of the clearest accounts yet of a lab running a real software factory in production, so it's worth slowing</description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through How OpenAI's Performance Factory keeps ChatGPT fast. It was written by Okay Zed and Cyrus Forbes, members of technical staff at OpenAI, and published on OpenAI's blog on November nineteenth. InfoQ wrote it up this morning. It's one of the clearest accounts yet of a lab running a real software factory in production, so it's worth slowing</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 13:07:27 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-08-openai-performance-factory-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-08-openai-performance-factory-deep-dive.mp3" length="4647541" type="audio/mpeg"/>
+      <itunes:duration>00:06:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Tuesday December 8: Copilot Fusion tops the coding agent index, Claude Code's auto mode warning, and OpenAI's Performance Factory</title>
+      <description>Good morning Iain. It's Tuesday, December 8th, and this is your AI News briefing. The big story: GitHub explained how Copilot Fusion works, and said it now ranks first on the independent Artificial Analysis Coding Agent Index. That's at about a third of the cost per task of Claude Code running Opus five point five on max. Fusion doesn't send each prompt to one model. For every turn it picks a plan</description>
+      <itunes:summary>Good morning Iain. It's Tuesday, December 8th, and this is your AI News briefing. The big story: GitHub explained how Copilot Fusion works, and said it now ranks first on the independent Artificial Analysis Coding Agent Index. That's at about a third of the cost per task of Claude Code running Opus five point five on max. Fusion doesn't send each prompt to one model. For every turn it picks a plan</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 13:06:23 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-08-edition-09</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-08-edition-09.mp3" length="2540086" type="audio/mpeg"/>
+      <itunes:duration>00:03:31</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: AI Software Factories Were a Mistake: We're Not There Yet</title>
+      <description>Hello Iain. This is a deep dive from AI News, walking through Tejas Kumar's post AI Software Factories Were a Mistake: We're Not There Yet, published on his blog on December fourth. Tejas is an AI engineer at IBM. The awkward part, as he says himself, is that he wrote this four weeks after publishing a guide called Source, Sink, Drain: How to Build an AI Software Factory. So this is a builder repo</description>
+      <itunes:summary>Hello Iain. This is a deep dive from AI News, walking through Tejas Kumar's post AI Software Factories Were a Mistake: We're Not There Yet, published on his blog on December fourth. Tejas is an AI engineer at IBM. The awkward part, as he says himself, is that he wrote this four weeks after publishing a guide called Source, Sink, Drain: How to Build an AI Software Factory. So this is a builder repo</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 13:16:08 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-07-ai-software-factories-mistake-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-07-ai-software-factories-mistake-deep-dive.mp3" length="4317144" type="audio/mpeg"/>
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Monday December 7: AI finds cracks in internet cryptography, Claude Code fails closed, and a dark factory post-mortem</title>
+      <description>Good morning Iain. It's Monday, December 7th, and this is your AI News briefing. The big story: Anthropic and OpenAI put out a joint statement on Saturday. While testing unreleased models, both labs separately found weaknesses in some of the cryptography that protects the internet. They say the new post-quantum standards aren't affected and there's no immediate threat, and they aren't publishing m</description>
+      <itunes:summary>Good morning Iain. It's Monday, December 7th, and this is your AI News briefing. The big story: Anthropic and OpenAI put out a joint statement on Saturday. While testing unreleased models, both labs separately found weaknesses in some of the cryptography that protects the internet. They say the new post-quantum standards aren't affected and there's no immediate threat, and they aren't publishing m</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 13:15:11 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-07-edition-08</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-07-edition-08.mp3" length="2439149" type="audio/mpeg"/>
+      <itunes:duration>00:03:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
