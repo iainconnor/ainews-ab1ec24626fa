@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI News for Iain</title>
+    <link>https://iainconnor.github.io/ainews-ab1ec24626fa/</link>
+    <atom:link href="https://iainconnor.github.io/ainews-ab1ec24626fa/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private Monday, Wednesday and Friday spoken briefing on AI for a startup CTO: new models, coding agents and dev tools, open and self-hosted models, and startup moves.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 13:21:44 +0000</lastBuildDate>
+    <itunes:author>AI News</itunes:author>
+    <itunes:summary>A private Monday, Wednesday and Friday spoken briefing on AI for a startup CTO: new models, coding agents and dev tools, open and self-hosted models, and startup moves.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>AI News</itunes:name></itunes:owner>
+    <itunes:image href="https://iainconnor.github.io/ainews-ab1ec24626fa/cover.jpg"/>
+    <image><url>https://iainconnor.github.io/ainews-ab1ec24626fa/cover.jpg</url><title>AI News for Iain</title><link>https://iainconnor.github.io/ainews-ab1ec24626fa/</link></image>
+    <item>
+      <title>AI News, Friday December 25: Mistral Vibe Harness Jump, Loyal Puli 1.5, and Ollama's Native Agent</title>
+      <description>Good morning Iain, and Merry Christmas. It is Friday, December 25, and this is your AI News briefing. The biggest story since Wednesday is a textbook proof of harness engineering. Without touching model weights or API pricing, Mistral shipped a reworked execution harness for its Vibe CLI coding agent, and Mistral 5 Nano jumped eleven points on the Artificial Analysis Coding Agent Index, from thirt</description>
+      <itunes:summary>Good morning Iain, and Merry Christmas. It is Friday, December 25, and this is your AI News briefing. The biggest story since Wednesday is a textbook proof of harness engineering. Without touching model weights or API pricing, Mistral shipped a reworked execution harness for its Vibe CLI coding agent, and Mistral 5 Nano jumped eleven points on the Artificial Analysis Coding Agent Index, from thirt</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 13:21:44 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-25-edition-18</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-25-edition-18.mp3" length="3696161" type="audio/mpeg"/>
+      <itunes:duration>00:05:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Self-Improving Software Factories: From factory.yaml to Recursive Harnesses</title>
+      <description>Welcome back to AI News. Today we have a deep dive into a standout practitioner write-up published this week by technology leader Vinci Rufus, titled Self-Improving Software Factories: From factory.yaml to Recursive Harnesses. If you listened to last Friday's deep dive on Vinci Rufus's state-of-the-software-factory landscape, this is the direct follow-up. Last week's conclusion was that code revie</description>
+      <itunes:summary>Welcome back to AI News. Today we have a deep dive into a standout practitioner write-up published this week by technology leader Vinci Rufus, titled Self-Improving Software Factories: From factory.yaml to Recursive Harnesses. If you listened to last Friday's deep dive on Vinci Rufus's state-of-the-software-factory landscape, this is the direct follow-up. Last week's conclusion was that code revie</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 13:20:25 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-25-self-improving-software-factories-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-25-self-improving-software-factories-deep-dive.mp3" length="5038124" type="audio/mpeg"/>
+      <itunes:duration>00:06:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Independent Assessment of Anthropic's Agent Control and Monitoring Systems</title>
+      <description>Welcome to today's deep dive. We're walking through a landmark report published on December 22nd by METR researchers David Rein, Asa Cooper Stickland, and Hjalmar Wijk: Independent Assessment of Anthropic's Agent Control and Monitoring Systems. If you're a startup CTO moving toward a dark factory—where coding agents take work from issue to merged PR with minimal human babysitting—this report is re</description>
+      <itunes:summary>Welcome to today's deep dive. We're walking through a landmark report published on December 22nd by METR researchers David Rein, Asa Cooper Stickland, and Hjalmar Wijk: Independent Assessment of Anthropic's Agent Control and Monitoring Systems. If you're a startup CTO moving toward a dark factory—where coding agents take work from issue to merged PR with minimal human babysitting—this report is re</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 13:14:13 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-23-anthropic-agent-control-assessment-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-23-anthropic-agent-control-assessment-deep-dive.mp3" length="5330590" type="audio/mpeg"/>
+      <itunes:duration>00:07:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Wednesday December 23: Claude 5.6 and its guardrail backlash, Kimi K3.2 Flash, and OpenRouter Verified ZDR</title>
+      <description>Good morning Iain. It's Wednesday, December 23rd, and this is your AI News briefing since Monday morning. The biggest story of the last forty-eight hours is Anthropic's launch of Claude Opus 5.6 and Sonnet 5.6, and the developer backlash that immediately followed. On capability, both models are major upgrades at the same per-token price as 5.5, with double usage limits through January 3rd. Opus 5.</description>
+      <itunes:summary>Good morning Iain. It's Wednesday, December 23rd, and this is your AI News briefing since Monday morning. The biggest story of the last forty-eight hours is Anthropic's launch of Claude Opus 5.6 and Sonnet 5.6, and the developer backlash that immediately followed. On capability, both models are major upgrades at the same per-token price as 5.5, with double usage limits through January 3rd. Opus 5.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 13:12:53 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-23-edition-17</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-23-edition-17.mp3" length="3460119" type="audio/mpeg"/>
+      <itunes:duration>00:04:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Coding Agents Are a Software Factory Problem</title>
+      <description>Welcome to an AI News deep dive. Today we're walking through Dewan Ahmed's December seventeenth essay, Coding Agents Are a Software Factory Problem, part four of his Field Notes from an Agent Builder series. Dewan opens with an observation every CTO running coding agents has felt firsthand. When you look back at an agent session that should have taken twenty minutes and instead burned two hours, t</description>
+      <itunes:summary>Welcome to an AI News deep dive. Today we're walking through Dewan Ahmed's December seventeenth essay, Coding Agents Are a Software Factory Problem, part four of his Field Notes from an Agent Builder series. Dewan opens with an observation every CTO running coding agents has felt firsthand. When you look back at an agent session that should have taken twenty minutes and instead burned two hours, t</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 13:21:31 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-21-coding-agents-software-factory-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-21-coding-agents-software-factory-deep-dive.mp3" length="4045679" type="audio/mpeg"/>
+      <itunes:duration>00:05:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Monday December 21: Anthropic's pretraining block, Gemini Helium, and Meta's Muse Glimmer 1.5</title>
+      <description>Good morning Iain. It's Monday, December 21st, and this is your AI News briefing since Friday morning. The big story over the weekend: Anthropic announced it will block LLM pretraining research starting with its next Opus model, covering pretraining data, tokenizers, architectures, optimizers and scaling at every model size. Anthropic also disclosed it has been slowing how fast public models impro</description>
+      <itunes:summary>Good morning Iain. It's Monday, December 21st, and this is your AI News briefing since Friday morning. The big story over the weekend: Anthropic announced it will block LLM pretraining research starting with its next Opus model, covering pretraining data, tokenizers, architectures, optimizers and scaling at every model size. Anthropic also disclosed it has been slowing how fast public models impro</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 13:20:33 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-21-edition-16</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-21-edition-16.mp3" length="3647887" type="audio/mpeg"/>
+      <itunes:duration>00:05:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: The State of Software Factories, December 2026</title>
+      <description>Welcome to this deep-dive episode. Today we're walking through Vinci Rufus's December 16th essay, The State of Software Factories, December 2026. If you're a startup CTO separating what is real from what is hype on the road to a dark factory, this is one of the clearest field reports of the year. Full credit to Vinci Rufus for bringing together the deployments, the critiques, and the first large-s</description>
+      <itunes:summary>Welcome to this deep-dive episode. Today we're walking through Vinci Rufus's December 16th essay, The State of Software Factories, December 2026. If you're a startup CTO separating what is real from what is hype on the road to a dark factory, this is one of the clearest field reports of the year. Full credit to Vinci Rufus for bringing together the deployments, the critiques, and the first large-s</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 13:15:12 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-18-state-of-software-factories-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-18-state-of-software-factories-deep-dive.mp3" length="4587668" type="audio/mpeg"/>
+      <itunes:duration>00:06:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Friday December 18: Mistral 5 NemoChonks, OpenCode ditches Electron, and this week's calls to action</title>
+      <description>Good morning Iain. It's Friday, December 18th, and this is your AI News briefing since Wednesday morning, plus your weekly calls to action. The big story: Mistral and NVIDIA released Mistral 5 Nano and Flash, nicknamed the NemoChonks. These are open-weight Mixture of Experts models with a one million token context window under a modified MIT license, free unless you sell model hosting or exceed a </description>
+      <itunes:summary>Good morning Iain. It's Friday, December 18th, and this is your AI News briefing since Wednesday morning, plus your weekly calls to action. The big story: Mistral and NVIDIA released Mistral 5 Nano and Flash, nicknamed the NemoChonks. These are open-weight Mixture of Experts models with a one million token context window under a modified MIT license, free unless you sell model hosting or exceed a </itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 13:14:06 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-18-edition-15</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-18-edition-15.mp3" length="3606195" type="audio/mpeg"/>
+      <itunes:duration>00:05:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deep dive: Principles of Loop Engineering</title>
+      <description>Welcome to a deep dive from AI News. Today's piece is Principles of Loop Engineering, published on December fourteenth on Jon's blog, You Are Not the Sea. Jon co-founded Culture Amp and Pyn, and he writes from running agent loops that, at Pyn, have shipped around a hundred and then two hundred pull requests in a day. All credit for the ideas goes to him. I'll walk through his nine principles, then</description>
+      <itunes:summary>Welcome to a deep dive from AI News. Today's piece is Principles of Loop Engineering, published on December fourteenth on Jon's blog, You Are Not the Sea. Jon co-founded Culture Amp and Pyn, and he writes from running agent loops that, at Pyn, have shipped around a hundred and then two hundred pull requests in a day. All credit for the ideas goes to him. I'll walk through his nine principles, then</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 13:17:38 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-16-loop-engineering-deep-dive</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-16-loop-engineering-deep-dive.mp3" length="3998973" type="audio/mpeg"/>
+      <itunes:duration>00:05:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Wednesday December 16: decision models everywhere, Claude Code eval builder, and Copilot review goes adaptive</title>
+      <description>Good morning Iain. It's Wednesday, December 16th, and this is your AI News briefing, covering everything since Monday morning. The big story is that decision models went mainstream this week. These are models that don't write text. You give them evidence, a question and a fixed set of options, and they hand back a probability for every option in one step. On Tuesday Google released Gemini Decision</description>
+      <itunes:summary>Good morning Iain. It's Wednesday, December 16th, and this is your AI News briefing, covering everything since Monday morning. The big story is that decision models went mainstream this week. These are models that don't write text. You give them evidence, a question and a fixed set of options, and they hand back a probability for every option in one step. On Tuesday Google released Gemini Decision</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 13:16:43 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-16-edition-14</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-16-edition-14.mp3" length="3067028" type="audio/mpeg"/>
+      <itunes:duration>00:04:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI News, Monday December 14: GPT-6.3 Astra and Persistent mode, the AI Hulud worm, and DeepSeek's Flash update</title>
+      <description>Good morning Iain. It's Monday, December 14th, and this is your AI News briefing, covering everything since Friday morning. The big story: OpenAI shipped GPT-6.3 Astra on Friday afternoon. It's now the default in Codex and available in GitHub Copilot, at unchanged API prices. Artificial Analysis puts it one point behind Claude Fable 5.2 at about a quarter of the cost per task. The bigger change fo</description>
+      <itunes:summary>Good morning Iain. It's Monday, December 14th, and this is your AI News briefing, covering everything since Friday morning. The big story: OpenAI shipped GPT-6.3 Astra on Friday afternoon. It's now the default in Codex and available in GitHub Copilot, at unchanged API prices. Artificial Analysis puts it one point behind Claude Fable 5.2 at about a quarter of the cost per task. The bigger change fo</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 13:14:32 +0000</pubDate>
+      <guid isPermaLink="false">ainews-2026-12-14-edition-13</guid>
+      <enclosure url="https://iainconnor.github.io/ainews-ab1ec24626fa/episodes/2026-12-14-edition-13.mp3" length="2983959" type="audio/mpeg"/>
+      <itunes:duration>00:04:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
